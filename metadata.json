@@ -1,6 +1,0 @@
-{
-  "name": "FileTo",
-  "description": "Local browser-based universal file converter for documents, structured data, and images with batch conversion and ZIP export.",
-  "requestFramePermissions": [],
-  "majorCapabilities": []
-}
